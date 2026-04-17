@@ -63,7 +63,7 @@ natural disaster - proj/
 
 ## Data Sources
 
-All datasets are publicly available. Download each file and place it in `data/raw/` with the exact filename shown above.
+Most datasets are included in the `data/raw/` folder of this repository. The one exception is `pa_funded_projects.csv` (263MB), which exceeds GitHub's file size limit and must be downloaded manually. Place it in `data/raw/` with the exact filename shown before running the notebooks.
 
 | Dataset | Source | Download |
 |---|---|---|

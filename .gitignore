@@ -4,8 +4,8 @@ __pycache__/
 *.pyo
 .ipynb_checkpoints/
 
-# Data files — too large for GitHub
-data/raw/
+# Data files
+data/raw/pa_funded_projects.csv
 data/processed/
 
 # Environment

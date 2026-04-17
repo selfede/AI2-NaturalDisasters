@@ -146,7 +146,7 @@ Logistic Regression wins on both val and test. The val–test gap (0.096) is att
 |---|---|---|
 | 1 | High vulnerability + high exposure | ~$0.89M per event |
 | 2 | Moderate profile | ~$0.13M per event |
-| 3 | Low vulnerability / low prior exposure | ~$0.12M per event |
+| 3 | Low vulnerability / low prior exposure | ~$0.15M per event |
 
 Priority 1 counties generate approximately 6–7x higher mean PA obligations than Priority 2/3 counties. Priority 2 and Priority 3 are not statistically distinguishable from each other, which is a known limitation of KMeans on this feature set.
 
